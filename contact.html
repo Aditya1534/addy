@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Aditya Arora</title>
+  <!-- Ionicons for mail/phone logos -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0f17, #1e1e2f, #121212);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 40px;
+    }
+
+    main {
+      max-width: 700px;
+      width: 100%;
+      background: rgba(20, 20, 30, 0.85);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 0 30px rgba(0, 200, 255, 0.3);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #00eaff;
+      text-shadow: 0 0 15px #00eaff;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #d0d0d0;
+      margin-bottom: 30px;
+      line-height: 1.8;
+    }
+
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 1.2rem;
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .contact-item ion-icon {
+      font-size: 2rem;
+      color: #00eaff;
+      transition: 0.3s;
+    }
+
+    .contact-item:hover {
+      color: #00eaff;
+      transform: scale(1.05);
+    }
+
+    .contact-item:hover ion-icon {
+      filter: drop-shadow(0 0 10px #00eaff);
+    }
+
+    /* Floating glowing Home button */
+    .home-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #003366;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 0 15px rgba(0, 102, 255, 0.7);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .home-btn:hover {
+      background: #0055cc;
+      box-shadow: 0 0 25px rgba(0, 170, 255, 1);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Let’s Connect!</h1>
+    <p>
+      Whether you want to collaborate, discuss new ideas, or just say hello, I’m always open for meaningful conversations.  
+      Reach out anytime — I’ll get back as quickly as possible. 🚀
+    </p>
+
+    <div class="contact-card">
+      <a href="mailto:adityaarora.98179@gmail.com" class="contact-item">
+        <ion-icon name="mail-outline"></ion-icon>
+        adityaarora.98179@gmail.com
+      </a>
+
+      <a href="tel:+919817954250" class="contact-item">
+        <ion-icon name="call-outline"></ion-icon>
+        +91 98179 54250
+      </a>
+    </div>
+  </main>
+
+  <!-- Floating glowing Home Button -->
+  <a href="index.html" class="home-btn">Home</a>
+
+</body>
+</html>
